@@ -1,0 +1,26 @@
+[
+  {
+    "event.type": "authentication_failure",
+    "source.service": "database",
+    "user.name": "guest",
+    "@timestamp": "2025-09-19T10:00:00Z"
+  },
+  {
+    "event.type": "authentication_success",
+    "source.service": "database",
+    "user.name": "admin",
+    "@timestamp": "2025-09-20T12:00:00Z"
+  },
+  {
+    "event.type": "authentication_failure",
+    "source.service": "ssh",
+    "user.name": "root",
+    "@timestamp": "2025-09-21T15:30:00Z"
+  },
+  {
+    "event.type": "process_crash",
+    "source.service": "windows",
+    "user.name": "system",
+    "@timestamp": "2025-09-22T08:45:00Z"
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "event.type": "authentication_failure",
+    "source.service": "database",
+    "user.name": "guest",
+    "@timestamp": "2025-09-19T10:00:00Z"
+  },
+  {
+    "event.type": "authentication_success",
+    "source.service": "database",
+    "user.name": "admin",
+    "@timestamp": "2025-09-20T12:00:00Z"
+  },
+  {
+    "event.type": "authentication_failure",
+    "source.service": "ssh",
+    "user.name": "root",
+    "@timestamp": "2025-09-21T15:30:00Z"
+  },
+  {
+    "event.type": "process_crash",
+    "source.service": "windows",
+    "user.name": "system",
+    "@timestamp": "2025-09-22T08:45:00Z"
+  },
+  {
+    "event.type": "authentication_failure",
+    "source.service": "ssh",
+    "user.name": "admin",
+    "@timestamp": "2025-09-25T21:29:16.708897Z"
+  },
+  {
+    "event.type": "authentication_failure",
+    "source.service": "webserver",
+    "user.name": "guest",
+    "@timestamp": "2025-09-21T07:54:15.708945Z"
+  },
+  {
+    "event.type": "authentication_failure",
+    "source.service": "ssh",
+    "user.name": "user1",
+    "@timestamp": "2025-09-22T12:42:18.708956Z"
+  },
+  {
+    "event.type": "process_crash",
+    "source.service": "linux",
+    "user.name": "system",
+    "@timestamp": "2025-09-18T08:26:37.708966Z"
+  },
+  {
+    "event.type": "file_access",
+    "source.service": "windows",
+    "user.name": "user2",
+    "@timestamp": "2025-09-23T11:53:40.708969Z"
+  },
+  {
+    "event.type": "authentication_success",
+    "source.service": "database",
+    "user.name": "admin",
+    "@timestamp": "2025-09-23T08:45:47.708990Z"
+  },
+  {
+    "event.type": "authentication_success",
+    "source.service": "webserver",
+    "user.name": "admin",
+    "@timestamp": "2025-09-21T11:54:18.709000Z"
+  },
+  {
+    "event.type": "process_crash",
+    "source.service": "windows",
+    "user.name": "system",
+    "@timestamp": "2025-09-21T10:47:38.709003Z"
+  },
+  {
+    "event.type": "authentication_failure",
+    "source.service": "webserver",
+    "user.name": "user1",
+    "@timestamp": "2025-09-20T03:19:38.709008Z"
+  },
+  {
+    "event.type": "file_access",
+    "source.service": "windows",
+    "user.name": "user2",
+    "@timestamp": "2025-09-24T17:30:06.709013Z"
+  },
+  {
+    "event.type": "process_crash",
+    "source.service": "linux",
+    "user.name": "system",
+    "@timestamp": "2025-09-24T17:37:09.709026Z"
+  },
+  {
+    "event.type": "authentication_success",
+    "source.service": "ssh",
+    "user.name": "root",
+    "@timestamp": "2025-09-24T17:27:56.709061Z"
+  },
+  {
+    "event.type": "authentication_failure",
+    "source.service": "webserver",
+    "user.name": "guest",
+    "@timestamp": "2025-09-24T16:50:23.709074Z"
+  },
+  {
+    "event.type": "authentication_success",
+    "source.service": "webserver",
+    "user.name": "user1",
+    "@timestamp": "2025-09-25T06:32:40.709090Z"
+  },
+  {
+    "event.type": "process_crash",
+    "source.service": "linux",
+    "user.name": "system",
+    "@timestamp": "2025-09-23T16:17:44.709095Z"
+  },
+  {
+    "event.type": "process_crash",
+    "source.service": "windows",
+    "user.name": "system",
+    "@timestamp": "2025-09-23T14:58:55.709098Z"
+  },
+  {
+    "event.type": "process_crash",
+    "source.service": "windows",
+    "user.name": "system",
+    "@timestamp": "2025-09-20T22:44:09.709111Z"
+  },
+  {
+    "event.type": "authentication_failure",
+    "source.service": "webserver",
+    "user.name": "guest",
+    "@timestamp": "2025-09-21T07:13:23.709123Z"
+  },
+  {
+    "event.type": "file_access",
+    "source.service": "windows",
+    "user.name": "user2",
+    "@timestamp": "2025-09-21T07:33:48.709125Z"
+  },
+  {
+    "event.type": "file_access",
+    "source.service": "linux",
+    "user.name": "user1",
+    "@timestamp": "2025-09-21T21:53:43.709161Z"
+  },
+  {
+    "event.type": "authentication_failure",
+    "source.service": "ssh",
+    "user.name": "guest",
+    "@timestamp": "2025-09-22T20:46:15.709182Z"
+  },
+  {
+    "event.type": "authentication_success",
+    "source.service": "webserver",
+    "user.name": "root",
+    "@timestamp": "2025-09-18T14:37:32.709192Z"
+  },
+  {
+    "event.type": "authentication_failure",
+    "source.service": "ssh",
+    "user.name": "guest",
+    "@timestamp": "2025-09-24T10:54:50.709200Z"
+  },
+  {
+    "event.type": "authentication_success",
+    "source.service": "database",
+    "user.name": "root",
+    "@timestamp": "2025-09-18T12:00:02.709210Z"
+  },
+  {
+    "event.type": "authentication_failure",
+    "source.service": "webserver",
+    "user.name": "root",
+    "@timestamp": "2025-09-20T10:11:33.709213Z"
+  },
+  {
+    "event.type": "authentication_failure",
+    "source.service": "ssh",
+    "user.name": "root",
+    "@timestamp": "2025-09-25T15:34:22.709218Z"
+  },
+  {
+    "event.type": "file_access",
+    "source.service": "windows",
+    "user.name": "user2",
+    "@timestamp": "2025-09-18T09:33:57.709223Z"
+  },
+  {
+    "event.type": "file_access",
+    "source.service": "linux",
+    "user.name": "user2",
+    "@timestamp": "2025-09-19T14:31:48.709233Z"
+  },
+  {
+    "event.type": "authentication_failure",
+    "source.service": "ssh",
+    "user.name": "root",
+    "@timestamp": "2025-09-20T15:23:22.709246Z"
+  },
+  {
+    "event.type": "process_crash",
+    "source.service": "linux",
+    "user.name": "system",
+    "@timestamp": "2025-09-21T23:12:25.709259Z"
+  },
+  {
+    "event.type": "authentication_success",
+    "source.service": "webserver",
+    "user.name": "root",
+    "@timestamp": "2025-09-20T18:43:28.709261Z"
+  },
+  {
+    "event.type": "authentication_success",
+    "source.service": "database",
+    "user.name": "root",
+    "@timestamp": "2025-09-22T19:07:10.709277Z"
+  },
+  {
+    "event.type": "authentication_failure",
+    "source.service": "webserver",
+    "user.name": "admin",
+    "@timestamp": "2025-09-25T16:03:35.709294Z"
+  },
+  {
+    "event.type": "authentication_failure",
+    "source.service": "ssh",
+    "user.name": "guest",
+    "@timestamp": "2025-09-19T16:43:03.709296Z"
+  },
+  {
+    "event.type": "authentication_failure",
+    "source.service": "database",
+    "user.name": "user2",
+    "@timestamp": "2025-09-25T06:00:54.709299Z"
+  },
+  {
+    "event.type": "authentication_success",
+    "source.service": "ssh",
+    "user.name": "root",
+    "@timestamp": "2025-09-25T22:05:48.709302Z"
+  },
+  {
+    "event.type": "authentication_failure",
+    "source.service": "webserver",
+    "user.name": "admin",
+    "@timestamp": "2025-09-19T09:39:00.709333Z"
+  },
+  {
+    "event.type": "authentication_failure",
+    "source.service": "webserver",
+    "user.name": "user2",
+    "@timestamp": "2025-09-18T07:53:08.709341Z"
+  },
+  {
+    "event.type": "authentication_failure",
+    "source.service": "ssh",
+    "user.name": "guest",
+    "@timestamp": "2025-09-21T11:51:58.709346Z"
+  },
+  {
+    "event.type": "process_crash",
+    "source.service": "linux",
+    "user.name": "system",
+    "@timestamp": "2025-09-20T11:33:06.709351Z"
+  },
+  {
+    "event.type": "process_crash",
+    "source.service": "windows",
+    "user.name": "system",
+    "@timestamp": "2025-09-18T02:29:58.709362Z"
+  },
+  {
+    "event.type": "authentication_failure",
+    "source.service": "database",
+    "user.name": "admin",
+    "@timestamp": "2025-09-24T18:51:14.709375Z"
+  },
+  {
+    "event.type": "process_crash",
+    "source.service": "windows",
+    "user.name": "system",
+    "@timestamp": "2025-09-25T18:43:13.709383Z"
+  },
+  {
+    "event.type": "authentication_failure",
+    "source.service": "database",
+    "user.name": "admin",
+    "@timestamp": "2025-09-22T15:07:58.709396Z"
+  },
+  {
+    "event.type": "authentication_failure",
+    "source.service": "database",
+    "user.name": "root",
+    "@timestamp": "2025-09-22T06:25:09.709406Z"
+  },
+  {
+    "event.type": "authentication_success",
+    "source.service": "ssh",
+    "user.name": "root",
+    "@timestamp": "2025-09-18T16:38:05.709417Z"
+  }
+]
